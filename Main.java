@@ -1,0 +1,7 @@
+import controller.FitnessApp;
+
+public class Main {
+    public static void main(String[] args) {
+        FitnessApp.run();
+    }
+}
